@@ -1,0 +1,73 @@
+<!-- form: used to collect data from the user
+ eg: sign up/login/help request/contact me-->
+ <!-- <form> </form> 
+  action on form; used to define what action needs to perform when a form is submitted
+  
+  <form action="/action.php">-!-->
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <h4>Registraion Form</h4>
+    <br>
+    <form action="/action.php">
+    
+        <input type="text" placeholder="Type something else">
+        <br>
+        <br>
+        <input type="password" placeholder="Enter your password">
+
+        <!-- labels -->
+         <h5>Select Your Class</h5>
+        <br>
+         <label for="101">
+         <input type="radio" value="class 11" name="class" id="101">Class 11 </label>
+         <br>
+         <label for="102">
+         <input type="radio" value="class 12" name="class" id="102">Class 12
+        </label>
+
+        <!-- checkbox -->
+         <br><br>
+         <H5>Select Fav Subject</H5>
+
+        <label for="Math">
+            <input type="checkbox" value="math" name="subject" id="101"> Math </label>
+            <br>
+        <label for="Biology">
+            <input type="checkbox" value="Biology" name="subject" id="102"> Biology </label>
+            <br>
+        <label for="Physics">
+            <input type="checkbox" value="Physics" name="subject" id="103"> Physics </label>
+            <br>
+            <br>
+                    <!-- for select -->
+            Select Your City
+         <select name="City">
+            <option value="Delhi">Delhi</option>
+            <option value="Lucknow">Lucknow</option>
+            <option value="Mumbai">Mumbai</option>
+         </select>
+         <br><br>
+                   <!-- For feedback -->
+        <textarea name="Feedback" id="101" placeholder="Please Give Your Feedback" rows="5" >Feedback Here</textarea>
+
+        <br>
+        <input type="Submit" value="Submit">
+        <br>
+        </form>
+
+        <!-- iFrame: web ke ander websites link dusre app ka aap open kr skte -->
+         <iframe width="500"  height="315" src="https://en.wikipedia.org/wiki/india"></iframe>
+
+</body>
+</html>
+
+<!-- labels: special name on input elemnts -->
+<!-- class and id-->
+<!-- Checkbox -->
